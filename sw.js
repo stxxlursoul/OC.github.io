@@ -1,6 +1,6 @@
 const root=self.registration.scope
 const prefix='astra367:'+root+':'
-const name=prefix+'3'
+const name=prefix+'4'
 const files=['index.html','manifest.webmanifest','apple-touch-icon.png','icon-192.png','icon-512.png'].map(f=>new URL(f,root).href)
 self.addEventListener('install',e=>e.waitUntil((async()=>{
  const cache=await caches.open(name)
